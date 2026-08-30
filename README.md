@@ -40,5 +40,9 @@
 - 小红点和三键：驱动良好。
 - 402A扩展坞USB接口、VGA、DP接口工作良好。
 
+### 关于开机密码
+- 跑条前要求输入密码，说明开启了 OpenCore 的 Boot Password：请在 `config.plist` 的 `Misc` 中将 `EnablePassword`（若启用了双重密码，`EnablePassword2` 也一并设为 `false`）设为 `false`。
+- 关闭后，OpenCore 启动时不再提示密码，直接显示 macOS 启动条（跑条），跑条结束后进入用户登录窗口，输入登录密码再进入桌面（请确认未开启自动登录）。
+
 ### 不工作的地方
 - VGA
